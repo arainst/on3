@@ -21,25 +21,26 @@ https://d3b0v7fggu5zwm.cloudfront.net/out/v1/ac934bd649dc47f699f793634de01635/in
 https://d2tjypxxy769fn.cloudfront.net/out/v1/52f468e951c14c6ba80d4d31c833fce6/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/2b/77/d7/2b77d79d4a511b3ba7ada19a775426f8.jpg" group-title="1. 🔴⚪NASIONAL",5.TRANSTV HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://20.detik.com/
-https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
-https://raw.githubusercontent.com/Cutsiffa/pl/refs/heads/main/Loc/Trtv.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 6.1; rv:109.0) Gecko/20100101 Firefox/115.0
+https://thunderbolt.web.id/live/gratis/123/18.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/2b/77/d7/2b77d79d4a511b3ba7ada19a775426f8.jpg" group-title="1. 🔴⚪NASIONAL",6.TRANSTV SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnpACZ3RxgaRQeEEvN5gKpCw
-http://31.43.191.125:8080/VIP019201762490519102/18754640ce7b/34324
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_uakgnhip
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_uakgnhip
 
 #EXTINF:-1 group-title="1. 🔴⚪NASIONAL" tvg-logo="https://i.pinimg.com/236x/6f/02/9a/6f029a90f14d30427266dcd5e380130d.jpg",8.TRANS7 HD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
-https://xcpro.biz.id:443/play/dYV3B3XWN54ZV-b1bZJcnkVXeCd6S_Wt28LRiOkqhJE
-http://31.43.191.125:8080/VIP019201762490519102/18754640ce7b/34325
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_a7dno7wk
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_a7dno7wk
 
 #EXTINF:-1 group-title="1. 🔴⚪NASIONAL" tvg-logo="https://i.pinimg.com/236x/6f/02/9a/6f029a90f14d30427266dcd5e380130d.jpg",7.TRANS7 SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
-https://raw.githubusercontent.com/Cutsiffa/pl/refs/heads/main/Loc/Tr7.m3u8
+#EXTVLCOPT:http-referer=https://www.cnbcindonesia.com/
+#EXTVLCOPT:http-origin=https://20.detik.com
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://thunderbolt.web.id/live/gratis/123/5.m3u8
 
 #EXTINF:-1 tvg-id="SCTV.Id" tvg-logo="https://i.pinimg.com/236x/3c/bc/56/3cbc565c444cca121ef3bff1bb0a53d0.jpg" group-title="1. 🔴⚪NASIONAL",9.SCTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
@@ -1970,83 +1971,6 @@ https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Le/Ch9.m3u8
 
 #EXTINF:-1 group-logo="https://i.pinimg.com/236x/ba/3d/f5/ba3df5a315a357e0db3b4746de24b390.jpg" group-title="MOVIE SATURDAY"
 
-#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/fISMHOSeF06WE9HnIJv88m8B9XR-60x90.jpg" group-title="NEW INDO", Nobody Loves Kay (2026)
-https://pixeldrain.com/api/file/TBkmVqhw?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/iAMLU1q565yXIdO24dJwucZAGmQ-60x90.jpg" group-title="NEW INDO", Sihir Tanah Kubur (2026)
-https://pixeldrain.com/api/file/Tv1yV6uX?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/sAepBid10sCZFU3SOaEmwll48S3-60x90.jpg" group-title="NEW INDO", Children of Heaven (2026)
-https://pixeldrain.com/api/file/b1L4xLUm?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/5xGB0dyoA0hpa0WtrKnqmMXvU5c-60x90.jpg" group-title="NEW INDO", Petaka Gunung Welirang (2026)
-https://pixeldrain.com/api/file/XLa1vHgY?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/10/w9B66TqXL0WGw2roQOk3ohxJQWM-60x90.jpg" group-title="NEW INDO", Warkop DKI ViRaLiN dOoOoNg..!! (2026)
-https://pixeldrain.com/api/file/N9TeXMDK?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/10/kIAltyOVZFIRFFFgBUBABb0HyF7-60x90.webp" group-title="NEW INDO",Badut Gendong (2026)
-https://pixeldrain.com/api/file/midGkme6?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2F213.232.235.172%2Fwp-content%2Fuploads%2F2026%2F10%2F90QpZP532pIP08Do5aSd4alQP2g-60x90.jpg&w=800&q=80" group-title="NEW INDO",Air Mata Buaya (2026)
-https://pixeldrain.com/api/file/MhD3RvFB?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/l403J4tkqgAhEVdK8KgNnTlnzkj.jpg" group-title="NEW INDO", Monster Pabrik Rambut (2026)
-https://pixeldrain.com/api/file/xopkr56F?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/8fhunSeMmpHG60ctLeYNef1MG3R.jpg" group-title="NEW INDO", Sekawan Limo 2 - Gunung Klawih (2026)
-https://pixeldrain.com/api/file/mPFGiJn7?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg" group-title="NEW INDO", the-ghost-and-the-gun-2026
-https://pixeldrain.com/api/file/qB1HTGe3?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/sAepBid10sCZFU3SOaEmwll48S3.jpg" group-title="NEW INDO", children-of-heaven-2026
-https://pixeldrain.com/api/file/b1L4xLUm?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg" group-title="NEW INDO", Serangan Balik (2026)
-https://pixeldrain.com/api/file/nKBAA97E?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/u4zui9IkRaIuCZwSogAMQSpjWax.jpg" group-title="NEW INDO", AIN (2026)
-https://pixeldrain.com/api/file/oN54Xu73?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/hDNUlUbOCqXK4a7o66rrbJti0eM.jpg" group-title="NEW INDO", 402 Rumah Sakit Angker Korea 2026
-https://pixeldrain.com/api/file/pYw2g7Tu?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/ht5YtmHwxCqagh1Vici7sFrsg4t.jpg" group-title="NEW INDO", Tuhan Benarkah Kau Mendengarku? 2026
-https://pixeldrain.com/api/file/apSrJGT7?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/aIUwa380i4HNaLyQFfzHjP9WZlN.jpg" group-title="NEW INDO", Sengkolo- Petaka Satu Suro 2026
-https://pixeldrain.com/api/file/M1jQicGM?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/4UDMXsxaQ4j2zk6JmPVGiZJvbx1.jpg" group-title="NEW INDO", Ayah Ini Arahnya Ke Mana Ya? 2026
-https://pixeldrain.com/api/file/aFyjNwnB?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/321rzg1B6RRhcuRgsFHjQ7Xl3XX.jpg" group-title="NEW INDO", Tumbal Proyek 2026
-https://pixeldrain.com/api/file/AFLqo2pK?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/tOQ9sWTkq0Yq0eCSj6KrD7NIBix.jpg" group-title="NEW INDO", Kupilih Jalur Langit 2026
-https://pixeldrain.com/api/file/Dnig9a8o?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/wh8Az2CLoBq1jDarvHNedX0CpEc.jpg" group-title="NEW INDO", Dilan ITB 1997 2026
-https://pixeldrain.com/api/file/t2c4NUR5?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/o8OCBngD7ded6iieicpDdXsk1xD.jpg" group-title="NEW INDO", Para Perasuk 2026
-https://pixeldrain.com/api/file/fFBxebR4?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg" group-title="NEW INDO", Ghost-in-the-cell-2026
-https://pixeldrain.com/api/file/WRDgn9RS?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/A1hyQ4SdgF1t5siriHHyeY8XSUq.jpg" group-title="NEW INDO", Check Out Sekarang Pay Later (Caper) 2026
-https://pixeldrain.com/api/file/jRzcPB2X?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/5iQT4xVcc8MokEVvYlruTSkOFfb.jpg" group-title="NEW INDO", Danur The Last Chapter 2026
-https://pixeldrain.com/api/file/9BhaTisD?download
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg" group-title="NEW INDO", The Furious (2026)
-https://pixeldrain.com/api/file/5a4ZwjGr?download
-
-series
-
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
 #EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0WTPNrj1-b93pTXWpNlKwfY8C_4B0_GX-5FSA6QT01Q&s=10" group-title="TIMELINE TO DOMSDAY", Avenger endgame encore 2026
@@ -2072,65 +1996,209 @@ https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv5.m3u8
 #EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx6RDAGl5M4dH_fnS7mYxJC_0rdNFNsoY1c6wVVB6csA&s=10" group-title="TIMELINE TO DOMSDAY", The Fantastic Four: First Steps 2025
 https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv6.m3u8
 
-#https://raw.githubusercontent.com/tipikita/Mov/refs/heads/main/Lv7.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
+#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6eXuu9lBrPQyv8N_1okkYKOBltz2cSyyCobeq8rMoYw&s=10" group-title="MOVIE SATURDAY", the thousand face of dunjia 2017
+https://stream.playcdn.de/playlist/9b3e43d00326cd7396c743a0c58015a7/5/480.m3u8?x=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRob9pU8fASz83PHQOKHRDsvrXa7RX1-m52rKZhgSDopg&s=10" group-title="MOVIE SATURDAY II", the eyes 2026
-https://pixeldrain.com/api/file/WLjNQsd8?download
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaIGDEW9xgqhHgp9iRGh_Loi93XKmUl2eBod-36oKWKg&s=10" group-title="MOVIE SATURDAY II", ok madam bon voyage 2026
-https://pixeldrain.com/api/file/XoTz3BZN?download
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKe72HjzIlrCaSnchwuZWm6HKQ7LG3i-CBfwpcwrYC1g&s=10" group-title="MOVIE SATURDAY II",train to busan 1
-https://pixeldrain.com/api/file/KVkDjqVy?download
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUGCvrgxpThgNubM1n0DX6h4fIX3d4nKUEXw7hgjcZrQ&s=10" group-title="MOVIE SATURDAY II", train to busan 2
-https://pixeldrain.com/api/file/ZNcjC7sY?download
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT967qciR4-Yq7SzjBAnFfT-rtjOo9jtaZjdB4w3rty-Q&s=10" group-title="MOVIE SATURDAY II",cek khodam 2026
-https://pixeldrain.com/api/file/h9UfGgcA?download
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVd24XlbCzgepJAYK3bNfvaLNo6ZzmCQcPvw6l5-gNMg&s=10" group-title="MOVIE SATURDAY II", Serangan Balik 2026
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
+#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgt8mv1BNOQbQ4SX9AnedlWI-_fGrHC6tMM5UfLzLFcw&s=10" group-title="MOVIE SATURDAY", the thousand face of dunjia 2 2020
+https://stream.playcdn.de/playlist/6641c80bb99c6554dcd9cdd7e4f6f61e/5/480.m3u8?x=1
+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
+#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvitEwlyJi5EHs8-8C7gCibswbe60hOe2r4qPQZvWtqw&s=10" group-title="MOVIE SATURDAY", the rope curse 4 kuntilanak 2026
+https://stream.playcdn.de/playlist/ca99ee75b00e258426321e677ac4d10b/1/0.m3u8?x=1
+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
+#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT33D_6Y8dF7aW9aA3vOevNq2npbLlhvDy9Ix5twXiVSA&s=10" group-title="MOVIE SATURDAY", mission cross 1 2024
+https://stream.playcdn.de/playlist/f016d6a21751790fa5c827631b1e2ac1/4/480.m3u8?x=1
+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
+#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNMlFrQEsIkytILSk829Sit9xO8KorEg23VgoY6VzwsQ&s=10" group-title="MOVIE SATURDAY", mission cross 2 2026
+https://stream.playcdn.de/playlist/56ddf52fdd91f7763c79418d83bd1219/1/0.m3u8?x=1
+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
+#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcbZfdTkAW1e0Yw4iw4hFIJ_2dfwKTLszsr-3h6Kk78A&s=10" group-title="MOVIE SATURDAY", dune part 1 2021
+https://stream.playcdn.de/playlist/91e6b8191a1a679eb7ba52c7b3c460e1/5/480.m3u8?x=1
+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
+#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoyYe0-kY9QdqB0V8VmFszi6BK54UUcUzgmli-MSbwHQ&s=10" group-title="MOVIE SATURDAY", dune part 2 2024
+https://stream.playcdn.de/playlist/5d782feb26dbcef0674519cefa3ecbc9/4/480.m3u8?x=1
+
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
+#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTSh6GEBC-U9Ym-8LAC_XvJa-IjGUhv0yd9597P-UzgA&s=10" group-title="MOVIE SATURDAY", samakdo 2026
+https://stream.playcdn.de/playlist/1577b89eb164408876edad308d97b27f/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/dm3eA2TS4RkUpgtiQlBgzvo7XOi.jpg" group-title="MOVIE SATURDAY ", phoenix-jones-the-rise-and-fall-of-a-real-life-superhero-2026
+https://pixeldrain.com/api/file/WAazJJM1?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/qK0l8mzBwiMV6N2lHTFccRVddLN.jpg" group-title="MOVIE SATURDAY ", 7 DOGS (2026)
+https://pixeldrain.com/api/file/d9iYoKjv?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg" group-title="MOVIE SATURDAY ", The Mongoose (2026)
+2026https://pixeldrain.com/api/file/UpXG6U2H?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/iScgvOU394qGoKfJCiX35LaNn8G.jpg" group-title="MOVIE SATURDAY ", Written In Blood (2026)
+https://pixeldrain.com/api/file/W7DtNwHL?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/aoODDt9kwu8e0EivSpPYkjCYZrS.jpg" group-title="MOVIE SATURDAY ", Killhouse (2026)
+https://pixeldrain.com/api/file/kvDhsKdp?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg" group-title="MOVIE SATURDAY ", The Odyssey (2026)
+https://pixeldrain.com/api/file/fyXgFWKH?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/1n37BJchWHLiSYQkuFxe5KjB951.jpg" group-title="MOVIE SATURDAY ", Hope (2026)
+https://pixeldrain.com/api/file/6FFi1qaU?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/yopXjun3ICFfJci2ukcEzceZjUs.jpg" group-title="MOVIE SATURDAY", The Fix (2026)
+https://pixeldrain.com/api/file/B2dXFjGe?download
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg" group-title="MOVIE SATURDAY", Spider-Man- Brand New Day (2026)
+https://pixeldrain.com/api/file/3UyA1Nu7?download
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/pu2VxGlpGwffOx292w18b1tv96j.jpg" group-title="MOVIE SATURDAY", Mutiny (2026)
+https://pixeldrain.com/api/file/qCnz9YwE?download
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg" group-title="MOVIE SATURDAY", Supergirl (2026)
+https://pixeldrain.com/api/file/Mdffp7rt?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg" group-title="MOVIE SATURDAY", The Mandalorian and Grogu (2026)
+https://stream.playcdn.de/playlist/323cd14c0b86660b4cd011214b04890c/2/480.m3u8?x=1
+https://files.catbox.moe/vgsgw0.mp4
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg" group-title="MOVIE SATURDAY", The Punisher- One Last Kill (2026)
+https://pixeldrain.com/api/file/4fJJXX46?download
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/6LmJD3Wohe0g4U62wgi7RyJqfE4.jpg" group-title="MOVIE SATURDAY", Citizen Vigilante (2026)
+https://pixeldrain.com/api/file/RQBMcW7q?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/4MknQ6878zU7751HFr3TNPPsW1S.jpg" group-title="MOVIE SATURDAY", The Swallow (2026)
+https://pixeldrain.com/api/file/iUuHdaxT?download
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/1ApfSA8JTqeha3GTFEY8syV4auq.jpg" group-title="MOVIE SATURDAY", Heart of the Beast (2026)
+https://pixeldrain.com/api/file/ZfhXSaiM?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg" group-title="MOVIE SATURDAY", Crime 101 (2026)
+https://pixeldrain.com/api/file/e2jwRaWX?download
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg" group-title="MOVIE SATURDAY", Mike & Nick & Nick & Alice (2026)
+https://pixeldrain.com/api/file/R9BP5SgK?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/original/wVnSiYL4MqN7utunt8ZdAcegje8.jpg" group-title="MOVIE SATURDAY", The Night Driver (2026)
+https://pixeldrain.com/api/file/8kLk6BBo?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/fISMHOSeF06WE9HnIJv88m8B9XR-60x90.jpg" group-title="BIOSKOP INDO", Nobody Loves Kay (2026)
+https://pixeldrain.com/api/file/TBkmVqhw?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/iAMLU1q565yXIdO24dJwucZAGmQ-60x90.jpg" group-title="BIOSKOP INDO", Sihir Tanah Kubur (2026)
+https://pixeldrain.com/api/file/Tv1yV6uX?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/sAepBid10sCZFU3SOaEmwll48S3-60x90.jpg" group-title="BIOSKOP INDO", Children of Heaven (2026)
+https://pixeldrain.com/api/file/b1L4xLUm?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/11/5xGB0dyoA0hpa0WtrKnqmMXvU5c-60x90.jpg" group-title="BIOSKOP INDO", Petaka Gunung Welirang (2026)
+https://pixeldrain.com/api/file/XLa1vHgY?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/10/w9B66TqXL0WGw2roQOk3ohxJQWM-60x90.jpg" group-title="BIOSKOP INDO", Warkop DKI ViRaLiN dOoOoNg..!! (2026)
+https://pixeldrain.com/api/file/N9TeXMDK?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://new39.ngefilm.site/wp-content/uploads/2026/10/kIAltyOVZFIRFFFgBUBABb0HyF7-60x90.webp" group-title="BIOSKOP INDO",Badut Gendong (2026)
+https://pixeldrain.com/api/file/midGkme6?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2F213.232.235.172%2Fwp-content%2Fuploads%2F2026%2F10%2F90QpZP532pIP08Do5aSd4alQP2g-60x90.jpg&w=800&q=80" group-title="BIOSKOP INDO",Air Mata Buaya (2026)
+https://pixeldrain.com/api/file/MhD3RvFB?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/l403J4tkqgAhEVdK8KgNnTlnzkj.jpg" group-title="BIOSKOP INDO", Monster Pabrik Rambut (2026)
+https://pixeldrain.com/api/file/xopkr56F?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/8fhunSeMmpHG60ctLeYNef1MG3R.jpg" group-title="BIOSKOP INDO", Sekawan Limo 2 - Gunung Klawih (2026)
+https://pixeldrain.com/api/file/mPFGiJn7?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg" group-title="BIOSKOP INDO", the-ghost-and-the-gun-2026
+https://pixeldrain.com/api/file/qB1HTGe3?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/sAepBid10sCZFU3SOaEmwll48S3.jpg" group-title="BIOSKOP INDO", children-of-heaven-2026
+https://pixeldrain.com/api/file/b1L4xLUm?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg" group-title="BIOSKOP INDO", Serangan Balik (2026)
 https://pixeldrain.com/api/file/nKBAA97E?download
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/u4zui9IkRaIuCZwSogAMQSpjWax.jpg" group-title="BIOSKOP INDO", AIN (2026)
+https://pixeldrain.com/api/file/oN54Xu73?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/hDNUlUbOCqXK4a7o66rrbJti0eM.jpg" group-title="BIOSKOP INDO", 402 Rumah Sakit Angker Korea 2026
+https://pixeldrain.com/api/file/pYw2g7Tu?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/ht5YtmHwxCqagh1Vici7sFrsg4t.jpg" group-title="BIOSKOP INDO", Tuhan Benarkah Kau Mendengarku? 2026
+https://pixeldrain.com/api/file/apSrJGT7?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/aIUwa380i4HNaLyQFfzHjP9WZlN.jpg" group-title="BIOSKOP INDO", Sengkolo- Petaka Satu Suro 2026
+https://pixeldrain.com/api/file/M1jQicGM?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/4UDMXsxaQ4j2zk6JmPVGiZJvbx1.jpg" group-title="BIOSKOP INDO", Ayah Ini Arahnya Ke Mana Ya? 2026
+https://pixeldrain.com/api/file/aFyjNwnB?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/321rzg1B6RRhcuRgsFHjQ7Xl3XX.jpg" group-title="BIOSKOP INDO", Tumbal Proyek 2026
+https://pixeldrain.com/api/file/AFLqo2pK?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/tOQ9sWTkq0Yq0eCSj6KrD7NIBix.jpg" group-title="BIOSKOP INDO", Kupilih Jalur Langit 2026
+https://pixeldrain.com/api/file/Dnig9a8o?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/wh8Az2CLoBq1jDarvHNedX0CpEc.jpg" group-title="BIOSKOP INDO", Dilan ITB 1997 2026
+https://pixeldrain.com/api/file/t2c4NUR5?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/o8OCBngD7ded6iieicpDdXsk1xD.jpg" group-title="BIOSKOP INDO", Para Perasuk 2026
+https://pixeldrain.com/api/file/fFBxebR4?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg" group-title="BIOSKOP INDO", Ghost-in-the-cell-2026
+https://pixeldrain.com/api/file/WRDgn9RS?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/A1hyQ4SdgF1t5siriHHyeY8XSUq.jpg" group-title="BIOSKOP INDO", Check Out Sekarang Pay Later (Caper) 2026
+https://pixeldrain.com/api/file/jRzcPB2X?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/5iQT4xVcc8MokEVvYlruTSkOFfb.jpg" group-title="BIOSKOP INDO", Danur The Last Chapter 2026
+https://pixeldrain.com/api/file/9BhaTisD?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/4DeSEKQqraTR10zYAkbQuRazagF.jpg" group-title="BIOSKOP INDO", Suzzanna -Santet Dosa di Atas Dosa 2026
+Nonton film sub Indo
+https://pixeldrain.com/api/file/szRsLWWi?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg" group-title="BIOSKOP INDO", The Furious-joe taslim-yayan (2026)
+https://pixeldrain.com/api/file/5a4ZwjGr?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w342/o2aUDzJxXJOGxfCyKF6oawHBf2d.jpg" group-title="BIOSKOP INDO", cek-khodam-2026
+https://pixeldrain.com/api/file/h9UfGgcA?download
+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRT9AS1Y39Tbwko8vC8nCYklLKNUkRh9mAgLGyqocjHjw&s=10" group-title="MOVIE SATURDAY II", where is my head 2026
-https://stream.playcdn.de/playlist/ad6db8e03a9be1e4cf1f15e416acc245/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCT5UkYtEIc4-egtofDyIbUobiS3X8cg4_MYcHKydoqg&s=10" group-title="Rise of the Merlin",EP 1
+https://stream.playcdn.de/playlist/5c0def8b93f18f6d0f5c1d14bbbb053a/3/480.m3u8?x=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ4TlI1Bs2o0bBhA5W9lkVKPRl5rnpUZEvHTlHz-F3Iw&s=10" group-title="MOVIE SATURDAY II", ramayana rise of a legend 2026
-https://stream.playcdn.de/playlist/a7822df326f06b6dfb9a44a45e6b4d8a/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCT5UkYtEIc4-egtofDyIbUobiS3X8cg4_MYcHKydoqg&s=10" group-title="Rise of the Merlin",EP 2
+https://stream.playcdn.de/playlist/a4246fb166d933ebf4d74dd04e8cc7a8/3/480.m3u8?x=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxwryal4KpkGKDiNCVqD9iPLC1rg3i8dj1d_wK9ARsUQ&s=10" group-title="MOVIE SATURDAY II", tristes tropiques 2026
-https://stream.playcdn.de/playlist/7dd535adce728a216925d777398f7842/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCT5UkYtEIc4-egtofDyIbUobiS3X8cg4_MYcHKydoqg&s=10" group-title="Rise of the Merlin",EP 3
+https://stream.playcdn.de/playlist/4e99c33d6f0881b85a2097384b653896/3/480.m3u8?x=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJaG3RE4W6WjDxkETiSxZMNHmGsuRn09sKlLE5Q-e_yg&s=10" group-title="MOVIE SATURDAY II", vitoria 2025
-https://stream.playcdn.de/playlist/bbfab6b001229736a27498d5b7642667/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCT5UkYtEIc4-egtofDyIbUobiS3X8cg4_MYcHKydoqg&s=10" group-title="Rise of the Merlin",EP 4
+https://stream.playcdn.de/playlist/a3328105a103dac8156a9c4cfac9eb6c/3/480.m3u8?x=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQUD4FleOPLs_zoiFonkeSLw1anvZeUxzZZ9JxKUXcBg&s=10" group-title="MOVIE SATURDAY II", paper tiger 2026
-https://stream.playcdn.de/playlist/143cfc20d597f25db90f5d7cd011384b/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCT5UkYtEIc4-egtofDyIbUobiS3X8cg4_MYcHKydoqg&s=10" group-title="Rise of the Merlin",EP 5
+https://stream.playcdn.de/playlist/9f166ed076b00f1d1f01cbc34ab13f64/3/480.m3u8?x=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSstpfhnXNt9zn38e4J42H4eURoFFljX9sH26AzwNNxqA&s=10" group-title="MOVIE SATURDAY II", proxies 2026
-https://stream.playcdn.de/playlist/f3fdf61ef9fc464a584e5b0548e87756/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCT5UkYtEIc4-egtofDyIbUobiS3X8cg4_MYcHKydoqg&s=10" group-title="Rise of the Merlin",EP 6
+https://stream.playcdn.de/playlist/1dd11787123c9da5b1eee6be282bd45f/3/480.m3u8?x=1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
 #EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-Rm8eAr-Fq6U8sAR7MN1DaPrLFVZHyYMop86bXzPoOw&s=10" group-title="MOVIE SATURDAY II", chronovisor 2026
-https://stream.playcdn.de/playlist/e8d0140d520ad179e7c872c43b6e8eba/1/0.m3u8?x=1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQj7cneFzY76R4ldbtsWyIZz1WYa6Eq0gdbKXh3SD9uJQ&s=10" group-title="MOVIE SATURDAY II", jinx 2026
-https://stream.playcdn.de/playlist/ab01a9dcab8ef33d2e9a015b5efab5e3/1/0.m3u8?x=1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRcO_NdrfcOtNeafKOhlMrrdw1f2tbonjImmNSmcMKPA&s=10" group-title="MOVIE SATURDAY II", permafrost 2026
-https://stream.playcdn.de/playlist/a9e1cc0efa1987b74cc61cdc7cb9398b/1/0.m3u8?x=1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAVi8iAQAiLs721DBNIM3cxzIMQ8hmdRLuhJcMyZCZPw&s=10" group-title="MOVIE SATURDAY II", tomb keeper 2026
-https://stream.playcdn.de/playlist/6f8b32f42e33a17d6541d2f4541a189a/1/0.m3u8?x=1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0 
-#EXTVLCOPT:http-referrer=https://tv12.lk21official.cc/
-#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNtduCiktIvo-69WVMfdp7fSamRzhm9f3Zbxm2Yhi3Yw&s=10" group-title="MOVIE SATURDAY II", dragon hunting mystery 2026
-https://stream.playcdn.de/playlist/962f39120f723b2c4b0e0439a37b8fd6/1/0.m3u8?x=1
+#EXTINF:-1 type="movie" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCT5UkYtEIc4-egtofDyIbUobiS3X8cg4_MYcHKydoqg&s=10" group-title="Rise of the Merlin",EP 7
+https://stream.playcdn.de/playlist/2451c918a5cd6621c38d76018dc33ca3/3/480.m3u8?x=1
+
 
 ============================================ ☆OLAHRAGA☆ =================================================
 
